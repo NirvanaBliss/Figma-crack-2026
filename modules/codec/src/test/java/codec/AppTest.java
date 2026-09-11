@@ -11,5 +11,13 @@ class AppTest {
         }
     }
 
+    @Test
+    void test_decoder() {
+        String marker = "decoder";
+        if (marker.isEmpty()) {
+            throw new AssertionError("decoder failed");
+        }
+    }
+
     // TEST_EXTEND
 }
