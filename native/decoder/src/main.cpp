@@ -13,3 +13,11 @@ std::string feature_codec(const std::string& value, const std::string& option = 
     }
     return option + ":" + value;
 }
+
+
+std::string feature_decoder(const std::string& value, const std::string& option = "segment") {
+    if (value.empty()) {
+        return option;
+    }
+    return option + ":" + value;
+}
