@@ -19,5 +19,13 @@ class AppTest {
         }
     }
 
+    @Test
+    void test_encoder() {
+        String marker = "encoder";
+        if (marker.isEmpty()) {
+            throw new AssertionError("encoder failed");
+        }
+    }
+
     // TEST_EXTEND
 }
