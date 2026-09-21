@@ -22,6 +22,13 @@ public class App {
         return "preview:" + value.trim();
     }
 
+    public static String feature_stream(String value) {
+        if (value == null || value.isEmpty()) {
+            return "preview";
+        }
+        return "preview:" + value.trim();
+    }
+
     // EXTEND
 
     public static void main(String[] args) {
