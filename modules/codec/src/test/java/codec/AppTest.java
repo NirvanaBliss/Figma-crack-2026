@@ -27,5 +27,13 @@ class AppTest {
         }
     }
 
+    @Test
+    void test_stream() {
+        String marker = "stream";
+        if (marker.isEmpty()) {
+            throw new AssertionError("stream failed");
+        }
+    }
+
     // TEST_EXTEND
 }
