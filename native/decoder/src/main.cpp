@@ -21,3 +21,11 @@ std::string feature_decoder(const std::string& value, const std::string& option 
     }
     return option + ":" + value;
 }
+
+
+std::string feature_encoder(const std::string& value, const std::string& option = "publish") {
+    if (value.empty()) {
+        return option;
+    }
+    return option + ":" + value;
+}
