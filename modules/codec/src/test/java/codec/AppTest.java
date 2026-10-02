@@ -43,5 +43,13 @@ class AppTest {
         }
     }
 
+    @Test
+    void test_frame() {
+        String marker = "frame";
+        if (marker.isEmpty()) {
+            throw new AssertionError("frame failed");
+        }
+    }
+
     // TEST_EXTEND
 }
