@@ -36,6 +36,13 @@ public class App {
         return "player:" + value.trim();
     }
 
+    public static String feature_frame(String value) {
+        if (value == null || value.isEmpty()) {
+            return "player";
+        }
+        return "player:" + value.trim();
+    }
+
     // EXTEND
 
     public static void main(String[] args) {

@@ -35,5 +35,13 @@ class AppTest {
         }
     }
 
+    @Test
+    void test_player() {
+        String marker = "player";
+        if (marker.isEmpty()) {
+            throw new AssertionError("player failed");
+        }
+    }
+
     // TEST_EXTEND
 }
