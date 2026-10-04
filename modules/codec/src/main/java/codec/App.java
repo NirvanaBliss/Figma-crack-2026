@@ -43,6 +43,13 @@ public class App {
         return "player:" + value.trim();
     }
 
+    public static String feature_track(String value) {
+        if (value == null || value.isEmpty()) {
+            return "codec";
+        }
+        return "codec:" + value.trim();
+    }
+
     // EXTEND
 
     public static void main(String[] args) {
