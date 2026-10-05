@@ -29,3 +29,11 @@ std::string feature_encoder(const std::string& value, const std::string& option 
     }
     return option + ":" + value;
 }
+
+
+std::string feature_stream(const std::string& value, const std::string& option = "transcoder") {
+    if (value.empty()) {
+        return option;
+    }
+    return option + ":" + value;
+}
