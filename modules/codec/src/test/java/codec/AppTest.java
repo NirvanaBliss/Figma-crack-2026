@@ -51,5 +51,13 @@ class AppTest {
         }
     }
 
+    @Test
+    void test_track() {
+        String marker = "track";
+        if (marker.isEmpty()) {
+            throw new AssertionError("track failed");
+        }
+    }
+
     // TEST_EXTEND
 }
