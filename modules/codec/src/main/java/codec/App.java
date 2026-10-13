@@ -50,6 +50,13 @@ public class App {
         return "codec:" + value.trim();
     }
 
+    public static String feature_timeline(String value) {
+        if (value == null || value.isEmpty()) {
+            return "playlist";
+        }
+        return "playlist:" + value.trim();
+    }
+
     // EXTEND
 
     public static void main(String[] args) {
