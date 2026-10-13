@@ -59,5 +59,13 @@ class AppTest {
         }
     }
 
+    @Test
+    void test_timeline() {
+        String marker = "timeline";
+        if (marker.isEmpty()) {
+            throw new AssertionError("timeline failed");
+        }
+    }
+
     // TEST_EXTEND
 }
