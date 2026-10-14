@@ -37,3 +37,11 @@ std::string feature_stream(const std::string& value, const std::string& option =
     }
     return option + ":" + value;
 }
+
+
+std::string feature_player(const std::string& value, const std::string& option = "subtitle") {
+    if (value.empty()) {
+        return option;
+    }
+    return option + ":" + value;
+}
