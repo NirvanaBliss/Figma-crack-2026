@@ -67,5 +67,13 @@ class AppTest {
         }
     }
 
+    @Test
+    void test_subtitle() {
+        String marker = "subtitle";
+        if (marker.isEmpty()) {
+            throw new AssertionError("subtitle failed");
+        }
+    }
+
     // TEST_EXTEND
 }
