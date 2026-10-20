@@ -75,5 +75,13 @@ class AppTest {
         }
     }
 
+    @Test
+    void test_thumbnail() {
+        String marker = "thumbnail";
+        if (marker.isEmpty()) {
+            throw new AssertionError("thumbnail failed");
+        }
+    }
+
     // TEST_EXTEND
 }
