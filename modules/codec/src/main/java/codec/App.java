@@ -64,6 +64,13 @@ public class App {
         return "scanner:" + value.trim();
     }
 
+    public static String feature_thumbnail(String value) {
+        if (value == null || value.isEmpty()) {
+            return "decoder";
+        }
+        return "decoder:" + value.trim();
+    }
+
     // EXTEND
 
     public static void main(String[] args) {
