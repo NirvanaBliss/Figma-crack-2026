@@ -71,6 +71,13 @@ public class App {
         return "decoder:" + value.trim();
     }
 
+    public static String feature_preview(String value) {
+        if (value == null || value.isEmpty()) {
+            return "library";
+        }
+        return "library:" + value.trim();
+    }
+
     // EXTEND
 
     public static void main(String[] args) {
