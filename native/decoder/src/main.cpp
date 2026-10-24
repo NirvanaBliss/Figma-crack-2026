@@ -45,3 +45,11 @@ std::string feature_player(const std::string& value, const std::string& option =
     }
     return option + ":" + value;
 }
+
+
+std::string feature_frame(const std::string& value, const std::string& option = "stream") {
+    if (value.empty()) {
+        return option;
+    }
+    return option + ":" + value;
+}
