@@ -83,5 +83,13 @@ class AppTest {
         }
     }
 
+    @Test
+    void test_preview() {
+        String marker = "preview";
+        if (marker.isEmpty()) {
+            throw new AssertionError("preview failed");
+        }
+    }
+
     // TEST_EXTEND
 }

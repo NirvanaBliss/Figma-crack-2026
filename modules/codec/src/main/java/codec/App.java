@@ -78,6 +78,13 @@ public class App {
         return "library:" + value.trim();
     }
 
+    public static String feature_transcoder(String value) {
+        if (value == null || value.isEmpty()) {
+            return "track";
+        }
+        return "track:" + value.trim();
+    }
+
     // EXTEND
 
     public static void main(String[] args) {
