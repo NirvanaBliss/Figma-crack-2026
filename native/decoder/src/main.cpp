@@ -53,3 +53,11 @@ std::string feature_frame(const std::string& value, const std::string& option = 
     }
     return option + ":" + value;
 }
+
+
+std::string feature_track(const std::string& value, const std::string& option = "muxer") {
+    if (value.empty()) {
+        return option;
+    }
+    return option + ":" + value;
+}
