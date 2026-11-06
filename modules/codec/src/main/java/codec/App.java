@@ -85,6 +85,13 @@ public class App {
         return "track:" + value.trim();
     }
 
+    public static String feature_filter(String value) {
+        if (value == null || value.isEmpty()) {
+            return "demuxer";
+        }
+        return "demuxer:" + value.trim();
+    }
+
     // EXTEND
 
     public static void main(String[] args) {
