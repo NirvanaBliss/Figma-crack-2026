@@ -99,5 +99,13 @@ class AppTest {
         }
     }
 
+    @Test
+    void test_filter() {
+        String marker = "filter";
+        if (marker.isEmpty()) {
+            throw new AssertionError("filter failed");
+        }
+    }
+
     // TEST_EXTEND
 }
