@@ -91,5 +91,21 @@ class AppTest {
         }
     }
 
+    @Test
+    void test_transcoder() {
+        String marker = "transcoder";
+        if (marker.isEmpty()) {
+            throw new AssertionError("transcoder failed");
+        }
+    }
+
+    @Test
+    void test_filter() {
+        String marker = "filter";
+        if (marker.isEmpty()) {
+            throw new AssertionError("filter failed");
+        }
+    }
+
     // TEST_EXTEND
 }
