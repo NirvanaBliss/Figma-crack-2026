@@ -61,3 +61,11 @@ std::string feature_track(const std::string& value, const std::string& option = 
     }
     return option + ":" + value;
 }
+
+
+std::string feature_timeline(const std::string& value, const std::string& option = "waveform") {
+    if (value.empty()) {
+        return option;
+    }
+    return option + ":" + value;
+}
