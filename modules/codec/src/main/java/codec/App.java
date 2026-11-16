@@ -92,6 +92,13 @@ public class App {
         return "demuxer:" + value.trim();
     }
 
+    public static String feature_mixer(String value) {
+        if (value == null || value.isEmpty()) {
+            return "publish";
+        }
+        return "publish:" + value.trim();
+    }
+
     // EXTEND
 
     public static void main(String[] args) {

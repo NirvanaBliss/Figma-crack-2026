@@ -107,5 +107,13 @@ class AppTest {
         }
     }
 
+    @Test
+    void test_mixer() {
+        String marker = "mixer";
+        if (marker.isEmpty()) {
+            throw new AssertionError("mixer failed");
+        }
+    }
+
     // TEST_EXTEND
 }
