@@ -99,6 +99,13 @@ public class App {
         return "publish:" + value.trim();
     }
 
+    public static String feature_playlist(String value) {
+        if (value == null || value.isEmpty()) {
+            return "waveform";
+        }
+        return "waveform:" + value.trim();
+    }
+
     // EXTEND
 
     public static void main(String[] args) {
