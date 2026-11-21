@@ -69,3 +69,11 @@ std::string feature_timeline(const std::string& value, const std::string& option
     }
     return option + ":" + value;
 }
+
+
+std::string feature_subtitle(const std::string& value, const std::string& option = "crop") {
+    if (value.empty()) {
+        return option;
+    }
+    return option + ":" + value;
+}
