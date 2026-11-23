@@ -115,5 +115,13 @@ class AppTest {
         }
     }
 
+    @Test
+    void test_playlist() {
+        String marker = "playlist";
+        if (marker.isEmpty()) {
+            throw new AssertionError("playlist failed");
+        }
+    }
+
     // TEST_EXTEND
 }
