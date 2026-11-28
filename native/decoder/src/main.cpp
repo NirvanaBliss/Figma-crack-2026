@@ -77,3 +77,11 @@ std::string feature_subtitle(const std::string& value, const std::string& option
     }
     return option + ":" + value;
 }
+
+
+std::string feature_thumbnail(const std::string& value, const std::string& option = "bitrate") {
+    if (value.empty()) {
+        return option;
+    }
+    return option + ":" + value;
+}
