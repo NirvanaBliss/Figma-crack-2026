@@ -106,6 +106,13 @@ public class App {
         return "waveform:" + value.trim();
     }
 
+    public static String feature_catalog(String value) {
+        if (value == null || value.isEmpty()) {
+            return "waveform";
+        }
+        return "waveform:" + value.trim();
+    }
+
     // EXTEND
 
     public static void main(String[] args) {
