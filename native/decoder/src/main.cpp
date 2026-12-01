@@ -85,3 +85,11 @@ std::string feature_thumbnail(const std::string& value, const std::string& optio
     }
     return option + ":" + value;
 }
+
+
+std::string feature_preview(const std::string& value, const std::string& option = "codec") {
+    if (value.empty()) {
+        return option;
+    }
+    return option + ":" + value;
+}
