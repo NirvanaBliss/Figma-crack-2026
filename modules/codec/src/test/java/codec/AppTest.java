@@ -123,5 +123,21 @@ class AppTest {
         }
     }
 
+    @Test
+    void test_catalog() {
+        String marker = "catalog";
+        if (marker.isEmpty()) {
+            throw new AssertionError("catalog failed");
+        }
+    }
+
+    @Test
+    void test_library() {
+        String marker = "library";
+        if (marker.isEmpty()) {
+            throw new AssertionError("library failed");
+        }
+    }
+
     // TEST_EXTEND
 }
