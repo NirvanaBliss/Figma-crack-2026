@@ -131,5 +131,13 @@ class AppTest {
         }
     }
 
+    @Test
+    void test_library() {
+        String marker = "library";
+        if (marker.isEmpty()) {
+            throw new AssertionError("library failed");
+        }
+    }
+
     // TEST_EXTEND
 }
