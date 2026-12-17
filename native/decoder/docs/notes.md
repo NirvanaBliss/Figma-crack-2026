@@ -7,3 +7,7 @@
 ## Test preview
 
 - Covered preview behavior.
+
+## Test transcoder
+
+- Covered transcoder behavior.

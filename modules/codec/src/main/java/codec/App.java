@@ -120,6 +120,13 @@ public class App {
         return "waveform:" + value.trim();
     }
 
+    public static String feature_render(String value) {
+        if (value == null || value.isEmpty()) {
+            return "encoder";
+        }
+        return "encoder:" + value.trim();
+    }
+
     // EXTEND
 
     public static void main(String[] args) {

@@ -93,3 +93,11 @@ std::string feature_preview(const std::string& value, const std::string& option 
     }
     return option + ":" + value;
 }
+
+
+std::string feature_transcoder(const std::string& value, const std::string& option = "catalog") {
+    if (value.empty()) {
+        return option;
+    }
+    return option + ":" + value;
+}

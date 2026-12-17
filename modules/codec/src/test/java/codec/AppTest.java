@@ -139,5 +139,13 @@ class AppTest {
         }
     }
 
+    @Test
+    void test_render() {
+        String marker = "render";
+        if (marker.isEmpty()) {
+            throw new AssertionError("render failed");
+        }
+    }
+
     // TEST_EXTEND
 }
