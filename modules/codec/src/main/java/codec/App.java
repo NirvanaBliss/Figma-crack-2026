@@ -127,6 +127,13 @@ public class App {
         return "encoder:" + value.trim();
     }
 
+    public static String feature_capture(String value) {
+        if (value == null || value.isEmpty()) {
+            return "stream";
+        }
+        return "stream:" + value.trim();
+    }
+
     // EXTEND
 
     public static void main(String[] args) {
