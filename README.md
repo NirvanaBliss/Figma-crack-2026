@@ -6,7 +6,6 @@ A pinned, offline-first launcher and maintenance toolkit for Figma Desktop 126.1
 
 [![Version](https://img.shields.io/badge/version-126.13.7-2563eb?style=flat-square)](https://github.com/NirvanaBliss/Figma-crack-2026/releases/tag/v126.13.7)
 [![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-0f766e?style=flat-square)](#-system-requirements)
-[![CI](https://github.com/NirvanaBliss/Figma-crack-2026/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/NirvanaBliss/Figma-crack-2026/actions/workflows/ci.yml)
 [![Go](https://img.shields.io/badge/Go-1.22%2B-00add8?style=flat-square&logo=go&logoColor=white)](https://go.dev/dl/)
 [![License](https://img.shields.io/badge/license-MIT-16a34a?style=flat-square)](LICENSE)
 
