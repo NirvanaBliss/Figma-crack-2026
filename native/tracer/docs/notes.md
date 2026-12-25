@@ -65,3 +65,7 @@ Generated rust workspace notes.
 ## Test counter
 
 - Covered counter behavior.
+
+## Feature gauge
+
+- Implemented gauge flow.
