@@ -1,3 +1,7 @@
 # collector
 
 Generated typescript workspace notes.
+
+## Feature metrics
+
+- Implemented metrics flow.
