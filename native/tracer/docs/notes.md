@@ -9,3 +9,7 @@ Generated rust workspace notes.
 ## Test metrics
 
 - Covered metrics behavior.
+
+## Feature tracer
+
+- Implemented tracer flow.
