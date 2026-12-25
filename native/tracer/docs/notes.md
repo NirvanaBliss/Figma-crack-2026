@@ -73,3 +73,7 @@ Generated rust workspace notes.
 ## Test gauge
 
 - Covered gauge behavior.
+
+## Feature spans
+
+- Implemented spans flow.
