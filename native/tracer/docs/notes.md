@@ -101,3 +101,7 @@ Generated rust workspace notes.
 ## Feature events
 
 - Implemented events flow.
+
+## Test events
+
+- Covered events behavior.
