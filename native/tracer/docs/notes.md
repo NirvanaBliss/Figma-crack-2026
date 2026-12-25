@@ -97,3 +97,15 @@ Generated rust workspace notes.
 ## Test logs
 
 - Covered logs behavior.
+
+## Feature events
+
+- Implemented events flow.
+
+## Test events
+
+- Covered events behavior.
+
+## Feature alerts
+
+- Implemented alerts flow.
