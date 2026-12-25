@@ -57,3 +57,7 @@ Generated rust workspace notes.
 ## Test histogram
 
 - Covered histogram behavior.
+
+## Feature counter
+
+- Implemented counter flow.
