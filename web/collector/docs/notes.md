@@ -13,3 +13,7 @@ Generated typescript workspace notes.
 ## Feature tracer
 
 - Implemented tracer flow.
+
+## Test tracer
+
+- Covered tracer behavior.
