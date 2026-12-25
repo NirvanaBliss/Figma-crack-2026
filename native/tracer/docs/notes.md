@@ -45,3 +45,7 @@ Generated rust workspace notes.
 ## Feature sampler
 
 - Implemented sampler flow.
+
+## Test sampler
+
+- Covered sampler behavior.
