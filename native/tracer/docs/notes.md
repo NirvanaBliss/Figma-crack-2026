@@ -69,3 +69,7 @@ Generated rust workspace notes.
 ## Feature gauge
 
 - Implemented gauge flow.
+
+## Test gauge
+
+- Covered gauge behavior.
