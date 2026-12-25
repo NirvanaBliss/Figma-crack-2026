@@ -85,3 +85,7 @@ Generated rust workspace notes.
 ## Feature traces
 
 - Implemented traces flow.
+
+## Test traces
+
+- Covered traces behavior.
