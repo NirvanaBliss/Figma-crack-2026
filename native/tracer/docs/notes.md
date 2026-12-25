@@ -33,3 +33,7 @@ Generated rust workspace notes.
 ## Test exporter
 
 - Covered exporter behavior.
+
+## Feature ingest
+
+- Implemented ingest flow.
