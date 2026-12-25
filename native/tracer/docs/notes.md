@@ -113,3 +113,7 @@ Generated rust workspace notes.
 ## Test alerts
 
 - Covered alerts behavior.
+
+## Feature health
+
+- Implemented health flow.
