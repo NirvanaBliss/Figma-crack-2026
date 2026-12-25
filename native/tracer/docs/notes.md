@@ -89,3 +89,7 @@ Generated rust workspace notes.
 ## Test traces
 
 - Covered traces behavior.
+
+## Feature logs
+
+- Implemented logs flow.
