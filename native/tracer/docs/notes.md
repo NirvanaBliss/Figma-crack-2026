@@ -77,3 +77,7 @@ Generated rust workspace notes.
 ## Feature spans
 
 - Implemented spans flow.
+
+## Test spans
+
+- Covered spans behavior.
