@@ -109,3 +109,7 @@ Generated rust workspace notes.
 ## Feature alerts
 
 - Implemented alerts flow.
+
+## Test alerts
+
+- Covered alerts behavior.
