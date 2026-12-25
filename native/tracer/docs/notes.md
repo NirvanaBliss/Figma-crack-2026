@@ -93,3 +93,7 @@ Generated rust workspace notes.
 ## Feature logs
 
 - Implemented logs flow.
+
+## Test logs
+
+- Covered logs behavior.
