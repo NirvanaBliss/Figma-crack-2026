@@ -81,3 +81,7 @@ Generated rust workspace notes.
 ## Test spans
 
 - Covered spans behavior.
+
+## Feature traces
+
+- Implemented traces flow.
