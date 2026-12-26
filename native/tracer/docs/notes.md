@@ -281,3 +281,7 @@ Generated rust workspace notes.
 ## Test reducer
 
 - Covered reducer behavior.
+
+## Feature encoder
+
+- Implemented encoder flow.
