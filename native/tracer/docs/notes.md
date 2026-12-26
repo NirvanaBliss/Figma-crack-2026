@@ -133,3 +133,7 @@ Generated rust workspace notes.
 ## Feature agent
 
 - Implemented agent flow.
+
+## Test agent
+
+- Covered agent behavior.
