@@ -145,3 +145,7 @@ Generated rust workspace notes.
 ## Test reporter
 
 - Covered reporter behavior.
+
+## Feature digest
+
+- Implemented digest flow.
