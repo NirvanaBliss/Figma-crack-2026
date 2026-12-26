@@ -237,3 +237,7 @@ Generated rust workspace notes.
 ## Feature dashboard
 
 - Implemented dashboard flow.
+
+## Test dashboard
+
+- Covered dashboard behavior.
