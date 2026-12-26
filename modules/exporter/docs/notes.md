@@ -21,3 +21,7 @@ Generated java workspace notes.
 ## Feature collector
 
 - Implemented collector flow.
+
+## Test collector
+
+- Covered collector behavior.
