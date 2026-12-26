@@ -53,3 +53,7 @@ Generated typescript workspace notes.
 ## Feature histogram
 
 - Implemented histogram flow.
+
+## Test histogram
+
+- Covered histogram behavior.
