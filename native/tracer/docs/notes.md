@@ -141,3 +141,7 @@ Generated rust workspace notes.
 ## Feature reporter
 
 - Implemented reporter flow.
+
+## Test reporter
+
+- Covered reporter behavior.
