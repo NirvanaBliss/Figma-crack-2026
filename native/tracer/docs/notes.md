@@ -157,3 +157,7 @@ Generated rust workspace notes.
 ## Feature bucket
 
 - Implemented bucket flow.
+
+## Test bucket
+
+- Covered bucket behavior.
