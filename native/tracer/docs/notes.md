@@ -149,3 +149,7 @@ Generated rust workspace notes.
 ## Feature digest
 
 - Implemented digest flow.
+
+## Test digest
+
+- Covered digest behavior.
