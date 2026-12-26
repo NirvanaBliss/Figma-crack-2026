@@ -217,3 +217,7 @@ Generated rust workspace notes.
 ## Test channel
 
 - Covered channel behavior.
+
+## Feature pipeline
+
+- Implemented pipeline flow.
