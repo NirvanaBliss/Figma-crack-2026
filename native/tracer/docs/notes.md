@@ -173,3 +173,11 @@ Generated rust workspace notes.
 ## Feature series
 
 - Implemented series flow.
+
+## Test series
+
+- Covered series behavior.
+
+## Feature labels
+
+- Implemented labels flow.
