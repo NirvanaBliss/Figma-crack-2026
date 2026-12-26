@@ -253,3 +253,7 @@ Generated rust workspace notes.
 ## Feature registry
 
 - Implemented registry flow.
+
+## Test registry
+
+- Covered registry behavior.
