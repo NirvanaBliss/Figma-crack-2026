@@ -137,3 +137,7 @@ Generated rust workspace notes.
 ## Test agent
 
 - Covered agent behavior.
+
+## Feature reporter
+
+- Implemented reporter flow.
