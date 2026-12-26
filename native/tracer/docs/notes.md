@@ -121,3 +121,11 @@ Generated rust workspace notes.
 ## Test health
 
 - Covered health behavior.
+
+## Feature probe
+
+- Implemented probe flow.
+
+## Test probe
+
+- Covered probe behavior.
