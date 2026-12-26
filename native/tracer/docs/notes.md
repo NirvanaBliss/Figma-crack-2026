@@ -177,3 +177,7 @@ Generated rust workspace notes.
 ## Test series
 
 - Covered series behavior.
+
+## Feature labels
+
+- Implemented labels flow.
