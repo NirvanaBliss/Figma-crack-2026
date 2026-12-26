@@ -1,6 +1,6 @@
 [project]
 name = "metrics"
-version = "0.6.0"
+version = "0.7.0"
 description = "Generated metrics service"
 requires-python = ">=3.11"
 
