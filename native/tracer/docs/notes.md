@@ -285,3 +285,7 @@ Generated rust workspace notes.
 ## Feature encoder
 
 - Implemented encoder flow.
+
+## Test encoder
+
+- Covered encoder behavior.
