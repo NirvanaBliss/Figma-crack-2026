@@ -265,3 +265,7 @@ Generated rust workspace notes.
 ## Test storage
 
 - Covered storage behavior.
+
+## Feature compactor
+
+- Implemented compactor flow.
