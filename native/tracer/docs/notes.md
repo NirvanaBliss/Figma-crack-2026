@@ -213,3 +213,7 @@ Generated rust workspace notes.
 ## Feature channel
 
 - Implemented channel flow.
+
+## Test channel
+
+- Covered channel behavior.
