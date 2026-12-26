@@ -261,3 +261,7 @@ Generated rust workspace notes.
 ## Feature storage
 
 - Implemented storage flow.
+
+## Test storage
+
+- Covered storage behavior.
