@@ -41,3 +41,7 @@ Generated java workspace notes.
 ## Test ingest
 
 - Covered ingest behavior.
+
+## Feature sampler
+
+- Implemented sampler flow.
