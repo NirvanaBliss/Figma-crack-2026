@@ -245,3 +245,7 @@ Generated rust workspace notes.
 ## Feature scheduler
 
 - Implemented scheduler flow.
+
+## Test scheduler
+
+- Covered scheduler behavior.
