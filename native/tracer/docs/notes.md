@@ -197,3 +197,7 @@ Generated rust workspace notes.
 ## Feature router
 
 - Implemented router flow.
+
+## Test router
+
+- Covered router behavior.
