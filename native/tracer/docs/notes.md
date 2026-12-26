@@ -193,3 +193,7 @@ Generated rust workspace notes.
 ## Test tags
 
 - Covered tags behavior.
+
+## Feature router
+
+- Implemented router flow.
