@@ -181,3 +181,7 @@ Generated rust workspace notes.
 ## Feature labels
 
 - Implemented labels flow.
+
+## Test labels
+
+- Covered labels behavior.
