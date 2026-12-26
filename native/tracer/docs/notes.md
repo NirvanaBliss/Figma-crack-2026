@@ -269,3 +269,7 @@ Generated rust workspace notes.
 ## Feature compactor
 
 - Implemented compactor flow.
+
+## Test compactor
+
+- Covered compactor behavior.
