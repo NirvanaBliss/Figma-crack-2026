@@ -229,3 +229,7 @@ Generated rust workspace notes.
 ## Feature monitor
 
 - Implemented monitor flow.
+
+## Test monitor
+
+- Covered monitor behavior.
