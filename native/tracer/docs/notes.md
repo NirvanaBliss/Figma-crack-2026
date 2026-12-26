@@ -125,3 +125,7 @@ Generated rust workspace notes.
 ## Feature probe
 
 - Implemented probe flow.
+
+## Test probe
+
+- Covered probe behavior.
