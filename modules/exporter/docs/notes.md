@@ -17,3 +17,7 @@ Generated java workspace notes.
 ## Test tracer
 
 - Covered tracer behavior.
+
+## Feature collector
+
+- Implemented collector flow.
