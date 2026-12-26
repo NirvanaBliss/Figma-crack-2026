@@ -221,3 +221,7 @@ Generated rust workspace notes.
 ## Feature pipeline
 
 - Implemented pipeline flow.
+
+## Test pipeline
+
+- Covered pipeline behavior.
