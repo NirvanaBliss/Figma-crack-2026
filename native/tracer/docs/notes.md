@@ -233,3 +233,7 @@ Generated rust workspace notes.
 ## Test monitor
 
 - Covered monitor behavior.
+
+## Feature dashboard
+
+- Implemented dashboard flow.
