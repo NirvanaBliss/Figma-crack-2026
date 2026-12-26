@@ -189,3 +189,7 @@ Generated rust workspace notes.
 ## Feature tags
 
 - Implemented tags flow.
+
+## Test tags
+
+- Covered tags behavior.
