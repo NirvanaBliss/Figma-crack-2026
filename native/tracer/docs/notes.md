@@ -241,3 +241,7 @@ Generated rust workspace notes.
 ## Test dashboard
 
 - Covered dashboard behavior.
+
+## Feature scheduler
+
+- Implemented scheduler flow.
