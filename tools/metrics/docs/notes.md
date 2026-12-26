@@ -29,3 +29,7 @@ Generated python workspace notes.
 ## Feature exporter
 
 - Implemented exporter flow.
+
+## Test exporter
+
+- Covered exporter behavior.
