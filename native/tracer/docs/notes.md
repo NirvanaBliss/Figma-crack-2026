@@ -161,3 +161,7 @@ Generated rust workspace notes.
 ## Test bucket
 
 - Covered bucket behavior.
+
+## Feature window
+
+- Implemented window flow.
