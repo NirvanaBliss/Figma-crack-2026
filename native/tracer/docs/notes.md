@@ -205,3 +205,7 @@ Generated rust workspace notes.
 ## Feature sink
 
 - Implemented sink flow.
+
+## Test sink
+
+- Covered sink behavior.
