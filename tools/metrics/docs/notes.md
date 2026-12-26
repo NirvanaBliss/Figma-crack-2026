@@ -61,3 +61,7 @@ Generated python workspace notes.
 ## Feature counter
 
 - Implemented counter flow.
+
+## Test counter
+
+- Covered counter behavior.
