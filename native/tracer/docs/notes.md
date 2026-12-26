@@ -257,3 +257,7 @@ Generated rust workspace notes.
 ## Test registry
 
 - Covered registry behavior.
+
+## Feature storage
+
+- Implemented storage flow.
