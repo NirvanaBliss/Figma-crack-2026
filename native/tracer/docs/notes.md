@@ -249,3 +249,7 @@ Generated rust workspace notes.
 ## Test scheduler
 
 - Covered scheduler behavior.
+
+## Feature registry
+
+- Implemented registry flow.
