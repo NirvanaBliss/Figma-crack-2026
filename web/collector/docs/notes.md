@@ -37,3 +37,7 @@ Generated typescript workspace notes.
 ## Feature ingest
 
 - Implemented ingest flow.
+
+## Test ingest
+
+- Covered ingest behavior.
