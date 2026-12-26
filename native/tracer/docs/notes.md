@@ -201,3 +201,7 @@ Generated rust workspace notes.
 ## Test router
 
 - Covered router behavior.
+
+## Feature sink
+
+- Implemented sink flow.
