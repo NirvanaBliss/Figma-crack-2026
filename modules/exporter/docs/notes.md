@@ -25,3 +25,11 @@ Generated java workspace notes.
 ## Test collector
 
 - Covered collector behavior.
+
+## Feature exporter
+
+- Implemented exporter flow.
+
+## Test exporter
+
+- Covered exporter behavior.

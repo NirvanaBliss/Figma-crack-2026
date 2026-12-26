@@ -209,3 +209,11 @@ Generated rust workspace notes.
 ## Test sink
 
 - Covered sink behavior.
+
+## Feature channel
+
+- Implemented channel flow.
+
+## Test channel
+
+- Covered channel behavior.
