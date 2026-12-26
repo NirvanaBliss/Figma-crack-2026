@@ -13,3 +13,7 @@ Generated java workspace notes.
 ## Feature tracer
 
 - Implemented tracer flow.
+
+## Test tracer
+
+- Covered tracer behavior.
