@@ -49,3 +49,7 @@ Generated typescript workspace notes.
 ## Test sampler
 
 - Covered sampler behavior.
+
+## Feature histogram
+
+- Implemented histogram flow.

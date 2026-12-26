@@ -225,3 +225,11 @@ Generated rust workspace notes.
 ## Test pipeline
 
 - Covered pipeline behavior.
+
+## Feature monitor
+
+- Implemented monitor flow.
+
+## Test monitor
+
+- Covered monitor behavior.
