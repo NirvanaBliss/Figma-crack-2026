@@ -153,3 +153,11 @@ Generated rust workspace notes.
 ## Test digest
 
 - Covered digest behavior.
+
+## Feature bucket
+
+- Implemented bucket flow.
+
+## Test bucket
+
+- Covered bucket behavior.
