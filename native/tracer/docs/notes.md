@@ -129,3 +129,7 @@ Generated rust workspace notes.
 ## Test probe
 
 - Covered probe behavior.
+
+## Feature agent
+
+- Implemented agent flow.
