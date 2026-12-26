@@ -169,3 +169,7 @@ Generated rust workspace notes.
 ## Test window
 
 - Covered window behavior.
+
+## Feature series
+
+- Implemented series flow.
