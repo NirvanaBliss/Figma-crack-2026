@@ -165,3 +165,7 @@ Generated rust workspace notes.
 ## Feature window
 
 - Implemented window flow.
+
+## Test window
+
+- Covered window behavior.
